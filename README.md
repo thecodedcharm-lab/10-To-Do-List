@@ -1,32 +1,34 @@
-# Day 11 – JavaScript Learning 🚀
+# Day 11/15 – JavaScript Learning 🚀
 
 ## 📝 To-Do List
 
-Created a basic To-Do List using HTML, CSS, and JavaScript.
+Built a basic To-Do List application using HTML, CSS and JavaScript.
 
-### Features
+### 🌐 Live Demo
+[View To-Do List](https://to-do-list-delta-virid-69.vercel.app/)
+
+### ✨ Features
 - Add new tasks.
 - Delete existing tasks.
-- Display tasks dynamically.
-- Alert when the input is empty.
+- Dynamic task management.
+- Empty input validation.
 
-### Concepts Learned
+### 🛠️ Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+
+### 📚 Concepts Practiced
 - DOM Manipulation
+- Functions
+- Event Handling
 - `getElementById()`
 - `createElement()`
 - `appendChild()`
 - `innerHTML`
 - `parentElement`
-- Event Handling
-- Functions
-- Input Handling
 
-### Technologies Used
-- HTML5
-- CSS3
-- JavaScript
+### 💡 Key Learning
+Learned how to dynamically create and remove HTML elements using JavaScript DOM manipulation.
 
-### What I Learned
-Practiced DOM manipulation and learned how JavaScript can dynamically create, display, and remove HTML elements based on user interactions.
-
-**Day 11/15 – Consistency is the key! 💻**
+**Day 11/15 – One project closer to mastering JavaScript! 🔥**
