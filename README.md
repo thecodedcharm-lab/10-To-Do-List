@@ -1,4 +1,4 @@
-# Day 11/15 – JavaScript Learning 🚀
+# Day 10/15 – JavaScript Learning 🚀
 
 ## 📝 To-Do List
 
