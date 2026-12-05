@@ -31,4 +31,4 @@ Built a basic To-Do List application using HTML, CSS and JavaScript.
 ### 💡 Key Learning
 Learned how to dynamically create and remove HTML elements using JavaScript DOM manipulation.
 
-**Day 11/15 – One project closer to mastering JavaScript! 🔥**
+**Day 10/15 – One project closer to mastering JavaScript! 🔥**
