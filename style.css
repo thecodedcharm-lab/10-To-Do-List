@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
 * {
     margin: 0;
     padding: 0;
@@ -5,62 +7,106 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+    font-family: 'Poppins', sans-serif;
+    background: #F0F1F3;
+    min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
+    color: #171717;
 }
 
 .container {
-    background-color: white;
-    padding: 25px;
-    width: 350px;
-    border-radius: 10px;
+    width: 420px;
+    background: white;
+    padding: 30px;
+    border: 1.5px solid #171717;
+    border-radius: 30px;
+    box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.08);
 }
 
 h1 {
     text-align: center;
-    margin-bottom: 20px;
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 28px;
 }
 
 .input-box {
     display: flex;
     gap: 10px;
+    margin-bottom: 25px;
 }
 
 input {
     flex: 1;
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
+    min-width: 0;
+    padding: 13px;
+    border: 1.5px solid #171717;
+    border-radius: 15px;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+    background: #F8F8F8;
+}
+
+input:focus {
+    background: #BFE9E4;
 }
 
 button {
-    padding: 10px 15px;
-    border: none;
-    background-color: #333;
-    color: white;
-    border-radius: 5px;
+    font-family: inherit;
     cursor: pointer;
+    transition: 0.2s ease;
 }
 
-ul {
+.input-box button {
+    padding: 12px 22px;
+    background: #F4E94E;
+    border: 1.5px solid #171717;
+    border-radius: 15px;
+    font-weight: 600;
+}
+
+.input-box button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 0 #171717;
+}
+
+#taskList {
     list-style: none;
-    margin-top: 20px;
 }
 
-li {
-    background-color: #f1f1f1;
-    padding: 10px;
-    margin-bottom: 10px;
+#taskList li {
+    background: #BFE9E4;
+    border: 1.5px solid #171717;
+    border-radius: 15px;
+    padding: 13px;
+    margin-bottom: 12px;
     display: flex;
     justify-content: space-between;
-    border-radius: 5px;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 500;
+    gap: 10px;
 }
 
-.delete {
-    background-color: red;
-    padding: 5px 10px;
+#taskList li button {
+    background: #F5A1A3;
+    border: 1.5px solid #171717;
+    border-radius: 10px;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+#taskList li button:hover {
+    background: #F4E94E;
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 90%;
+        padding: 22px;
+    }
 }
